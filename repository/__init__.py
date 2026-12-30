@@ -1,0 +1,8 @@
+from repository.temel_repository import TemelRepository
+from repository.kullanici_repository import KullaniciRepository
+from repository.musteri_repository import MusteriRepository
+from repository.oda_repository import OdaTipiRepository, OdaRepository
+from repository.rezervasyon_repository import RezervasyonRepository
+from repository.odeme_repository import OdemeRepository
+from repository.ayar_repository import EkHizmetRepository, SezonRepository
+from repository.calisan_repository import DepartmanGorevRepository

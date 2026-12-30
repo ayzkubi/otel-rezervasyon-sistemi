@@ -1,0 +1,1057 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AnaPanelSayfasi</class>
+ <widget class="QWidget" name="AnaPanelSayfasi">
+  <layout class="QVBoxLayout" name="ana_duzen">
+   <property name="spacing">
+    <number>14</number>
+   </property>
+   <property name="leftMargin">
+    <number>22</number>
+   </property>
+   <property name="topMargin">
+    <number>18</number>
+   </property>
+   <property name="rightMargin">
+    <number>22</number>
+   </property>
+   <property name="bottomMargin">
+    <number>18</number>
+   </property>
+   <item>
+    <layout class="QHBoxLayout" name="baslik_satiri">
+     <item>
+      <layout class="QVBoxLayout" name="baslik_sol">
+       <property name="spacing">
+        <number>2</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="lbl_baslik">
+         <property name="text">
+          <string>Ana Panel</string>
+         </property>
+         <property name="sayfaBaslik" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="lbl_hosgeldiniz">
+         <property name="text">
+          <string>Hoş geldiniz</string>
+         </property>
+         <property name="sayfaAltBaslik" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <spacer name="baslik_bosluk">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_yenile">
+       <property name="minimumSize">
+        <size>
+         <width>96</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="text">
+        <string> Yenile</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_yeni_rezervasyon">
+       <property name="minimumSize">
+        <size>
+         <width>155</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="text">
+        <string> Yeni Rezervasyon</string>
+       </property>
+       <property name="birincil" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="kart_satiri">
+     <property name="spacing">
+      <number>14</number>
+     </property>
+     <item>
+      <widget class="QFrame" name="kart_doluluk">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_doluluk">
+        <property name="spacing">
+         <number>6</number>
+        </property>
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <layout class="QHBoxLayout" name="h_doluluk">
+          <item>
+           <widget class="QLabel" name="lbl_doluluk_baslik">
+            <property name="text">
+             <string>Doluluk Oranı</string>
+            </property>
+            <property name="kartBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="sp_dol">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>10</width>
+              <height>10</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="ikon_doluluk"/>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_doluluk_deger">
+          <property name="text">
+           <string>%0,0</string>
+          </property>
+          <property name="kartDeger" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QProgressBar" name="pb_doluluk">
+          <property name="value">
+           <number>0</number>
+          </property>
+          <property name="textVisible">
+           <bool>false</bool>
+          </property>
+          <property name="inceCubuk" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_doluluk_alt">
+          <property name="text">
+           <string>0 / 0 oda dolu</string>
+          </property>
+          <property name="kartAlt" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_giris">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_giris">
+        <property name="spacing">
+         <number>6</number>
+        </property>
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <layout class="QHBoxLayout" name="h_giris">
+          <item>
+           <widget class="QLabel" name="lbl_giris_baslik">
+            <property name="text">
+             <string>Bugünkü Girişler</string>
+            </property>
+            <property name="kartBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="sp_gir">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>10</width>
+              <height>10</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="ikon_giris"/>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_giris_deger">
+          <property name="text">
+           <string>0</string>
+          </property>
+          <property name="kartDeger" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QProgressBar" name="pb_giris">
+          <property name="value">
+           <number>0</number>
+          </property>
+          <property name="textVisible">
+           <bool>false</bool>
+          </property>
+          <property name="inceCubuk" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_giris_alt">
+          <property name="text">
+           <string>0 tanesi tamamlandı</string>
+          </property>
+          <property name="kartAlt" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_cikis">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_cikis">
+        <property name="spacing">
+         <number>6</number>
+        </property>
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <layout class="QHBoxLayout" name="h_cikis">
+          <item>
+           <widget class="QLabel" name="lbl_cikis_baslik">
+            <property name="text">
+             <string>Bugünkü Çıkışlar</string>
+            </property>
+            <property name="kartBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="sp_cik">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>10</width>
+              <height>10</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="ikon_cikis"/>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_cikis_deger">
+          <property name="text">
+           <string>0</string>
+          </property>
+          <property name="kartDeger" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QProgressBar" name="pb_cikis">
+          <property name="value">
+           <number>0</number>
+          </property>
+          <property name="textVisible">
+           <bool>false</bool>
+          </property>
+          <property name="inceCubuk" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_cikis_alt">
+          <property name="text">
+           <string>0 tanesi tamamlandı</string>
+          </property>
+          <property name="kartAlt" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_gelir">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_gelir">
+        <property name="spacing">
+         <number>6</number>
+        </property>
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <layout class="QHBoxLayout" name="h_gelir">
+          <item>
+           <widget class="QLabel" name="lbl_gelir_baslik">
+            <property name="text">
+             <string>Aylık Gelir</string>
+            </property>
+            <property name="kartBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="sp_gel">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>10</width>
+              <height>10</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="ikon_gelir"/>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_gelir_deger">
+          <property name="text">
+           <string>₺0,00</string>
+          </property>
+          <property name="kartGelir" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="gelir_ara">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeType">
+           <enum>QSizePolicy::Policy::Fixed</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>10</width>
+            <height>7</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_gelir_alt">
+          <property name="text">
+           <string>İptal edilmeyen rezervasyonlar</string>
+          </property>
+          <property name="kartAlt" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="orta_satir">
+     <property name="spacing">
+      <number>14</number>
+     </property>
+     <item stretch="34">
+      <widget class="QFrame" name="oda_durumu_grafik_kart">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>255</height>
+        </size>
+       </property>
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="oda_grafik_duzen">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <layout class="QHBoxLayout" name="oda_durum_baslik_satir">
+          <item>
+           <widget class="QLabel" name="lbl_oda_durum_grafik">
+            <property name="text">
+             <string>Oda Durumu</string>
+            </property>
+            <property name="bolumBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="sp_od_b">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>10</width>
+              <height>10</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="lbl_toplam_oda_rozet">
+            <property name="text">
+             <string>400 Toplam Oda</string>
+            </property>
+            <property name="rozetEtiket" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="oda_bar_dolu">
+          <property name="spacing">
+           <number>4</number>
+          </property>
+          <item>
+           <layout class="QHBoxLayout" name="h_bar_dolu">
+            <item>
+             <widget class="QLabel" name="lbl_od_dolu_ad">
+              <property name="text">
+               <string>●  Dolu</string>
+              </property>
+              <property name="styleSheet">
+               <string>color: #23533F; font-weight: 600;</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="sp_d1">
+              <property name="orientation">
+               <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>10</width>
+                <height>10</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_od_dolu_sayi">
+              <property name="text">
+               <string>0 oda (%0,0)</string>
+              </property>
+              <property name="styleSheet">
+               <string>font-weight: 700; color: #1F2D27;</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QProgressBar" name="pb_od_dolu">
+            <property name="textVisible">
+             <bool>false</bool>
+            </property>
+            <property name="durumCubuk" stdset="0">
+             <string>dolu</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="oda_bar_bos">
+          <property name="spacing">
+           <number>4</number>
+          </property>
+          <item>
+           <layout class="QHBoxLayout" name="h_bar_bos">
+            <item>
+             <widget class="QLabel" name="lbl_od_bos_ad">
+              <property name="text">
+               <string>●  Boş</string>
+              </property>
+              <property name="styleSheet">
+               <string>color: #6B8B7A; font-weight: 600;</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="sp_d2">
+              <property name="orientation">
+               <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>10</width>
+                <height>10</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_od_bos_sayi">
+              <property name="text">
+               <string>0 oda (%0,0)</string>
+              </property>
+              <property name="styleSheet">
+               <string>font-weight: 700; color: #1F2D27;</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QProgressBar" name="pb_od_bos">
+            <property name="textVisible">
+             <bool>false</bool>
+            </property>
+            <property name="durumCubuk" stdset="0">
+             <string>bos</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="oda_bar_temizlik">
+          <property name="spacing">
+           <number>4</number>
+          </property>
+          <item>
+           <layout class="QHBoxLayout" name="h_bar_temizlik">
+            <item>
+             <widget class="QLabel" name="lbl_od_temizlik_ad">
+              <property name="text">
+               <string>●  Temizlikte</string>
+              </property>
+              <property name="styleSheet">
+               <string>color: #B47D22; font-weight: 600;</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="sp_d3">
+              <property name="orientation">
+               <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>10</width>
+                <height>10</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_od_temizlik_sayi">
+              <property name="text">
+               <string>0 oda (%0,0)</string>
+              </property>
+              <property name="styleSheet">
+               <string>font-weight: 700; color: #1F2D27;</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QProgressBar" name="pb_od_temizlik">
+            <property name="textVisible">
+             <bool>false</bool>
+            </property>
+            <property name="durumCubuk" stdset="0">
+             <string>temizlik</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="oda_bar_bakim">
+          <property name="spacing">
+           <number>4</number>
+          </property>
+          <item>
+           <layout class="QHBoxLayout" name="h_bar_bakim">
+            <item>
+             <widget class="QLabel" name="lbl_od_bakim_ad">
+              <property name="text">
+               <string>●  Bakımda</string>
+              </property>
+              <property name="styleSheet">
+               <string>color: #C43E3E; font-weight: 600;</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="sp_d4">
+              <property name="orientation">
+               <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>10</width>
+                <height>10</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_od_bakim_sayi">
+              <property name="text">
+               <string>0 oda (%0,0)</string>
+              </property>
+              <property name="styleSheet">
+               <string>font-weight: 700; color: #1F2D27;</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QProgressBar" name="pb_od_bakim">
+            <property name="textVisible">
+             <bool>false</bool>
+            </property>
+            <property name="durumCubuk" stdset="0">
+             <string>bakim</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="od_alt_bosluk">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>10</width>
+            <height>10</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item stretch="34">
+      <widget class="QFrame" name="yedi_gun_grafik_kart">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>255</height>
+        </size>
+       </property>
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="yedi_gun_duzen">
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_yedi_gun_grafik">
+          <property name="text">
+           <string>Son 7 Gün Doluluk Oranı (%)</string>
+          </property>
+          <property name="bolumBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QWidget" name="yedi_gun_grafik_alani"/>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item stretch="32">
+      <widget class="QFrame" name="uyarilar_kart">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>255</height>
+        </size>
+       </property>
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="uyari_duzen">
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_uyarilar">
+          <property name="text">
+           <string>Önemli Uyarılar</string>
+          </property>
+          <property name="bolumBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QListWidget" name="uyarilar_listesi"/>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item stretch="1">
+    <layout class="QHBoxLayout" name="alt_satir">
+     <property name="spacing">
+      <number>14</number>
+     </property>
+     <item stretch="68">
+      <widget class="QFrame" name="bugun_giris_kart">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="giris_tablo_duzen">
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_bugun_giris_tablo">
+          <property name="text">
+           <string>Bugünkü Girişler &amp; Rezervasyonlar</string>
+          </property>
+          <property name="bolumBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="bugun_giris_tablo">
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <property name="selectionBehavior">
+           <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+          </property>
+          <property name="selectionMode">
+           <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+          </property>
+          <property name="editTriggers">
+           <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item stretch="32">
+      <widget class="QFrame" name="hizli_checkin_kart">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="checkin_duzen">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <property name="leftMargin">
+         <number>16</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>16</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_hizli_checkin">
+          <property name="text">
+           <string>Hızlı Check-in</string>
+          </property>
+          <property name="bolumBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_hc_rez">
+          <property name="text">
+           <string>Rez. No / Misafir</string>
+          </property>
+          <property name="kartBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QComboBox" name="hc_rezervasyon_combo"/>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="hc_tarih_satir">
+          <property name="spacing">
+           <number>10</number>
+          </property>
+          <item>
+           <layout class="QVBoxLayout" name="v_hc_giris">
+            <property name="spacing">
+             <number>4</number>
+            </property>
+            <item>
+             <widget class="QLabel" name="lbl_hc_giris">
+              <property name="text">
+               <string>Giriş Tarihi</string>
+              </property>
+              <property name="kartAlt" stdset="0">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="hc_giris_input">
+              <property name="readOnly">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="v_hc_cikis">
+            <property name="spacing">
+             <number>4</number>
+            </property>
+            <item>
+             <widget class="QLabel" name="lbl_hc_cikis">
+              <property name="text">
+               <string>Çıkış Tarihi</string>
+              </property>
+              <property name="kartAlt" stdset="0">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="hc_cikis_input">
+              <property name="readOnly">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_hc_bilgi">
+          <property name="text">
+           <string/>
+          </property>
+          <property name="kartAlt" stdset="0">
+           <bool>true</bool>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="hc_alt_bosluk">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>10</width>
+            <height>10</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="hc_buton_satir">
+          <property name="spacing">
+           <number>10</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="btn_hc_checkin">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>38</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Check-in Yap</string>
+            </property>
+            <property name="birincil" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_hc_detay">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>38</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Detaylar</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

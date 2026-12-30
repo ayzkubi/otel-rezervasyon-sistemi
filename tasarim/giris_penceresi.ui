@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GirisPenceresi</class>
+ <widget class="QDialog" name="GirisPenceresi">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>510</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>780</width>
+    <height>490</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Otel Rezervasyon Yönetim Sistemi — Personel Girişi</string>
+  </property>
+  <layout class="QHBoxLayout" name="ana_yatay_duzen">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QFrame" name="giris_sol_panel">
+     <property name="minimumSize">
+      <size>
+       <width>320</width>
+       <height>0</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>320</width>
+       <height>16777215</height>
+      </size>
+     </property>
+     <layout class="QVBoxLayout" name="sol_panel_duzen">
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <property name="leftMargin">
+       <number>32</number>
+      </property>
+      <property name="topMargin">
+       <number>38</number>
+      </property>
+      <property name="rightMargin">
+       <number>30</number>
+      </property>
+      <property name="bottomMargin">
+       <number>28</number>
+      </property>
+      <item>
+       <widget class="QFrame" name="giris_logo_kart">
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>156</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>16777215</width>
+          <height>156</height>
+         </size>
+        </property>
+        <layout class="QVBoxLayout" name="giris_logo_kart_duzen">
+         <property name="leftMargin">
+          <number>14</number>
+         </property>
+         <property name="topMargin">
+          <number>12</number>
+         </property>
+         <property name="rightMargin">
+          <number>14</number>
+         </property>
+         <property name="bottomMargin">
+          <number>12</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="giris_logo_etiket">
+           <property name="text">
+            <string/>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="sol_alt_baslik">
+        <property name="text">
+         <string>Kurumsal Otel Rezervasyon ve Ön Büro Yönetim Sistemi</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="styleSheet">
+         <string>color: #D7E5DC; font-size: 13px; font-weight: 600;</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="sol_aciklama">
+        <property name="text">
+         <string>•  Ön Büro ve Rezervasyon Yönetimi
+•  Gerçek Zamanlı Doluluk Takvimi
+•  Departman ve Yetki Kontrolü
+•  Finansal Raporlama ve Belge Üretimi</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="styleSheet">
+         <string>color: #B7CEC0; font-size: 12px; line-height: 1.6;</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="sol_bosluk">
+        <property name="orientation">
+         <enum>Qt::Orientation::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>40</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="sol_alt_not">
+        <property name="text">
+         <string>Kurumsal Masaüstü Uygulaması
+Sürüm 1.0</string>
+        </property>
+        <property name="styleSheet">
+         <string>color: #93B2A0; font-size: 11px;</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QFrame" name="giris_sag_panel">
+     <layout class="QVBoxLayout" name="sag_panel_duzen">
+      <property name="spacing">
+       <number>12</number>
+      </property>
+      <property name="leftMargin">
+       <number>44</number>
+      </property>
+      <property name="topMargin">
+       <number>42</number>
+      </property>
+      <property name="rightMargin">
+       <number>44</number>
+      </property>
+      <property name="bottomMargin">
+       <number>28</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="giris_baslik">
+        <property name="text">
+         <string>Personel Girişi</string>
+        </property>
+        <property name="sayfaBaslik" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="giris_alt_baslik">
+        <property name="text">
+         <string>Devam etmek için kurumsal hesabınızla oturum açın.</string>
+        </property>
+        <property name="sayfaAltBaslik" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="ust_bosluk">
+        <property name="orientation">
+         <enum>Qt::Orientation::Vertical</enum>
+        </property>
+        <property name="sizeType">
+         <enum>QSizePolicy::Policy::Fixed</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>10</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_kullanici_adi">
+        <property name="text">
+         <string>E-posta veya telefon numarası</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="kullanici_adi_input">
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>38</height>
+         </size>
+        </property>
+        <property name="placeholderText">
+         <string>ornek@otel.com veya 05321112233</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_sifre">
+        <property name="text">
+         <string>Şifre</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="sifre_input">
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>38</height>
+         </size>
+        </property>
+        <property name="echoMode">
+         <enum>QLineEdit::EchoMode::Password</enum>
+        </property>
+        <property name="placeholderText">
+         <string>Şifrenizi girin</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="beni_hatirla_check">
+        <property name="text">
+         <string>Beni hatırla</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="hata_etiketi">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="hataKutusu" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="giris_buton">
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>42</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>Giriş Yap</string>
+        </property>
+        <property name="default">
+         <bool>true</bool>
+        </property>
+        <property name="birincil" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="kayit_satiri">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_hesap_soru">
+          <property name="text">
+           <string>Hesabınız yok mu?</string>
+          </property>
+          <property name="styleSheet">
+           <string>color: #62736A; font-size: 12px;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="kayit_ol_buton">
+          <property name="minimumSize">
+           <size>
+            <width>175</width>
+            <height>36</height>
+           </size>
+          </property>
+          <property name="text">
+           <string>Hesap Oluştur</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <spacer name="alt_bosluk">
+        <property name="orientation">
+         <enum>Qt::Orientation::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="demo_not">
+        <property name="text">
+         <string>© 2026 Otel Rezervasyon Yönetim Sistemi · Yetkili Personel Erişimi</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+        <property name="styleSheet">
+         <string>color: #889890; font-size: 11px;</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

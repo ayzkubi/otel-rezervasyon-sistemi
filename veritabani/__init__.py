@@ -1,0 +1,1 @@
+from veritabani.veritabani_yoneticisi import VeritabaniYoneticisi

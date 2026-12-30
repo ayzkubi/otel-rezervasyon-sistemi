@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RaporSayfasi</class>
+ <widget class="QWidget" name="RaporSayfasi">
+  <layout class="QVBoxLayout" name="ana_duzen">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>20</number>
+   </property>
+   <property name="topMargin">
+    <number>18</number>
+   </property>
+   <property name="rightMargin">
+    <number>20</number>
+   </property>
+   <property name="bottomMargin">
+    <number>18</number>
+   </property>
+   <item>
+    <layout class="QHBoxLayout" name="baslik_satiri">
+     <item>
+      <widget class="QLabel" name="lbl_baslik">
+       <property name="text">
+        <string>Raporlar ve İstatistikler</string>
+       </property>
+       <property name="sayfaBaslik" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_alt">
+       <property name="text">
+        <string>Gelir, doluluk ve rezervasyon analizi</string>
+       </property>
+       <property name="sayfaAltBaslik" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="baslik_bosluk">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="filtre_kart">
+     <property name="kart" stdset="0">
+      <bool>true</bool>
+     </property>
+     <layout class="QHBoxLayout" name="filtre_duzen">
+      <property name="spacing">
+       <number>10</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="lbl_donem">
+        <property name="text">
+         <string>Rapor dönemi:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QDateEdit" name="baslangic_tarih">
+        <property name="calendarPopup">
+         <bool>true</bool>
+        </property>
+        <property name="displayFormat">
+         <string>dd.MM.yyyy</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_tire">
+        <property name="text">
+         <string>–</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QDateEdit" name="bitis_tarih">
+        <property name="calendarPopup">
+         <bool>true</bool>
+        </property>
+        <property name="displayFormat">
+         <string>dd.MM.yyyy</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_tip">
+        <property name="text">
+         <string>Oda tipi:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="oda_tipi_filtre"/>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_rapor_olustur">
+        <property name="text">
+         <string>Raporu Oluştur</string>
+        </property>
+        <property name="birincil" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="filtre_bosluk">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_pdf_aktar">
+        <property name="text">
+         <string>PDF'e Aktar</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_csv_aktar">
+        <property name="text">
+         <string>CSV</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="kpi_satiri">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <widget class="QFrame" name="kart_gelir">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_gelir">
+        <item>
+         <widget class="QLabel" name="lbl_gelir_b">
+          <property name="text">
+           <string>Toplam Gelir</string>
+          </property>
+          <property name="kartBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_gelir_d">
+          <property name="text">
+           <string>₺0,00</string>
+          </property>
+          <property name="styleSheet">
+           <string>font-size: 18px; font-weight: 700; color: #1F4D3A;</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_doluluk">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_doluluk">
+        <item>
+         <widget class="QLabel" name="lbl_doluluk_b">
+          <property name="text">
+           <string>Doluluk Oranı</string>
+          </property>
+          <property name="kartBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_doluluk_d">
+          <property name="text">
+           <string>%0,0</string>
+          </property>
+          <property name="kartDeger" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_adr">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_adr">
+        <item>
+         <widget class="QLabel" name="lbl_adr_b">
+          <property name="text">
+           <string>Ort. Gecelik Fiyat (ADR)</string>
+          </property>
+          <property name="kartBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_adr_d">
+          <property name="text">
+           <string>₺0,00</string>
+          </property>
+          <property name="kartDeger" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_geceleme">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_geceleme">
+        <item>
+         <widget class="QLabel" name="lbl_geceleme_b">
+          <property name="text">
+           <string>Toplam Geceleme</string>
+          </property>
+          <property name="kartBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_geceleme_d">
+          <property name="text">
+           <string>0</string>
+          </property>
+          <property name="kartDeger" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_iptal">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="l_iptal">
+        <item>
+         <widget class="QLabel" name="lbl_iptal_b">
+          <property name="text">
+           <string>İptal Oranı</string>
+          </property>
+          <property name="kartBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_iptal_d">
+          <property name="text">
+           <string>%0,0</string>
+          </property>
+          <property name="kartDeger" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item stretch="1">
+    <layout class="QHBoxLayout" name="grafik_alani">
+     <property name="spacing">
+      <number>12</number>
+     </property>
+     <item stretch="55">
+      <widget class="QFrame" name="aylik_gelir_kart">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="aylik_duzen">
+        <item>
+         <widget class="QLabel" name="lbl_aylik_baslik">
+          <property name="text">
+           <string>Aylık Gelir (₺)</string>
+          </property>
+          <property name="bolumBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QWidget" name="aylik_gelir_grafik_alani"/>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item stretch="45">
+      <layout class="QVBoxLayout" name="sag_grafikler">
+       <property name="spacing">
+        <number>12</number>
+       </property>
+       <item stretch="1">
+        <widget class="QFrame" name="oda_tipi_grafik_kart">
+         <property name="kart" stdset="0">
+          <bool>true</bool>
+         </property>
+         <layout class="QVBoxLayout" name="tip_grafik_duzen">
+          <item>
+           <widget class="QLabel" name="lbl_tip_grafik">
+            <property name="text">
+             <string>Oda Tipine Göre Gelir Dağılımı</string>
+            </property>
+            <property name="bolumBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="oda_tipi_grafik_alani"/>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item stretch="1">
+        <widget class="QFrame" name="haftalik_doluluk_kart">
+         <property name="kart" stdset="0">
+          <bool>true</bool>
+         </property>
+         <layout class="QVBoxLayout" name="haftalik_duzen">
+          <item>
+           <widget class="QLabel" name="lbl_haftalik_grafik">
+            <property name="text">
+             <string>Haftalık Doluluk Eğilimi (%)</string>
+            </property>
+            <property name="bolumBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="haftalik_doluluk_grafik_alani"/>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

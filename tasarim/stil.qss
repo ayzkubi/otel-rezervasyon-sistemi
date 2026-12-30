@@ -1,0 +1,512 @@
+QMainWindow, QDialog, QWidget {
+    background-color: #F6F7F4;
+    color: #1F2D27;
+    font-family: "Segoe UI", "Arial", sans-serif;
+    font-size: 13px;
+}
+
+QLabel {
+    background-color: transparent;
+}
+
+QMenuBar {
+    background-color: #F6F7F4;
+    color: #24332C;
+    border-bottom: 1px solid #E2E7E3;
+    padding: 3px 10px;
+}
+
+QMenuBar::item {
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+QMenuBar::item:selected {
+    background-color: #E3EBE5;
+}
+
+QMenu {
+    background-color: #FFFFFF;
+    border: 1px solid #D4DDD7;
+    border-radius: 8px;
+    padding: 4px;
+    menu-scrollable: 1;
+}
+
+QMenu::item {
+    padding: 6px 22px;
+    border-radius: 5px;
+}
+
+QMenu::item:selected {
+    background-color: #23533F;
+    color: #FFFFFF;
+}
+
+QStatusBar {
+    background-color: #EFF3F0;
+    color: #54665D;
+    border-top: 1px solid #DFE6E1;
+    font-size: 12px;
+    padding-left: 8px;
+}
+
+QFrame#sol_menu_frame {
+    background-color: #EBF0EC;
+    border-right: 1px solid #DCE3DE;
+}
+
+QFrame#sol_menu_frame QLabel {
+    background-color: transparent;
+    color: #23332C;
+}
+
+QLabel#marka_logo_ikon {
+    background-color: transparent;
+    padding: 2px 0px;
+}
+
+QFrame#sol_ayrac {
+    background-color: #DCE3DE;
+    max-height: 1px;
+    min-height: 1px;
+}
+
+QPushButton[navButon="true"] {
+    background-color: transparent;
+    color: #2B3B33;
+    text-align: left;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QPushButton[navButon="true"]:hover {
+    background-color: #E0E8E2;
+    color: #1A3A2B;
+}
+
+QPushButton[navButon="true"][aktif="true"] {
+    background-color: #D7E3DB;
+    color: #1B4735;
+    font-weight: 700;
+}
+
+QPushButton#btn_cikis_yap {
+    background-color: #FFFFFF;
+    color: #24332C;
+    border: 1px solid #CFD8D2;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-weight: 600;
+}
+
+QPushButton#btn_cikis_yap:hover {
+    background-color: #FEE2E2;
+    color: #B91C1C;
+    border-color: #FCA5A5;
+}
+
+QFrame#giris_sol_panel {
+    background-color: #1F4736;
+    border: none;
+}
+
+QFrame#giris_sol_panel QLabel {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QFrame#giris_sol_panel QFrame#giris_logo_kart {
+    background-color: #FFFFFF;
+    border: 1px solid #D7E5DC;
+    border-radius: 16px;
+}
+
+QFrame#giris_sol_panel QLabel#giris_logo_etiket {
+    background-color: transparent;
+}
+
+QFrame#giris_sag_panel {
+    background-color: #FFFFFF;
+}
+
+QFrame[kart="true"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E7E3;
+    border-radius: 12px;
+}
+
+QFrame[kart="true"]:hover {
+    border-color: #CFD8D2;
+}
+
+QLabel[sayfaBaslik="true"] {
+    font-size: 22px;
+    font-weight: 700;
+    color: #182921;
+    background-color: transparent;
+}
+
+QLabel[sayfaAltBaslik="true"] {
+    font-size: 13px;
+    color: #62736A;
+    background-color: transparent;
+}
+
+QLabel[kartBaslik="true"] {
+    font-size: 12px;
+    font-weight: 600;
+    color: #54665D;
+    background-color: transparent;
+}
+
+QLabel[kartDeger="true"] {
+    font-size: 22px;
+    font-weight: 700;
+    color: #182921;
+    background-color: transparent;
+}
+
+QLabel[kartGelir="true"] {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1F4D3A;
+    background-color: transparent;
+}
+
+QLabel[kartAlt="true"] {
+    font-size: 11px;
+    color: #697B72;
+    background-color: transparent;
+}
+
+QLabel[bolumBaslik="true"] {
+    font-size: 14px;
+    font-weight: 700;
+    color: #182921;
+    background-color: transparent;
+}
+
+QLabel[rozetEtiket="true"] {
+    background-color: #EFF3F0;
+    color: #3D5248;
+    border: 1px solid #DCE3DE;
+    border-radius: 6px;
+    padding: 3px 9px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QLabel[hataKutusu="true"] {
+    background-color: #FEF2F2;
+    color: #B91C1C;
+    border: 1px solid #FECACA;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+QLabel[bilgiNotu="true"] {
+    background-color: #F3F6F4;
+    color: #465950;
+    border: 1px solid #DFE6E1;
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12px;
+}
+
+QProgressBar[inceCubuk="true"] {
+    background-color: #E7ECE8;
+    border: none;
+    border-radius: 3px;
+    min-height: 7px;
+    max-height: 7px;
+}
+
+QProgressBar[inceCubuk="true"]::chunk {
+    background-color: #23533F;
+    border-radius: 3px;
+}
+
+QProgressBar[durumCubuk="dolu"] {
+    background-color: #E7ECE8;
+    border: none;
+    border-radius: 4px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+QProgressBar[durumCubuk="dolu"]::chunk {
+    background-color: #23533F;
+    border-radius: 4px;
+}
+
+QProgressBar[durumCubuk="bos"] {
+    background-color: #E7ECE8;
+    border: none;
+    border-radius: 4px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+QProgressBar[durumCubuk="bos"]::chunk {
+    background-color: #8BA898;
+    border-radius: 4px;
+}
+
+QProgressBar[durumCubuk="temizlik"] {
+    background-color: #E7ECE8;
+    border: none;
+    border-radius: 4px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+QProgressBar[durumCubuk="temizlik"]::chunk {
+    background-color: #C28B2E;
+    border-radius: 4px;
+}
+
+QProgressBar[durumCubuk="bakim"] {
+    background-color: #E7ECE8;
+    border: none;
+    border-radius: 4px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+QProgressBar[durumCubuk="bakim"]::chunk {
+    background-color: #C43E3E;
+    border-radius: 4px;
+}
+
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit, QTextEdit {
+    background-color: #FFFFFF;
+    color: #1F2D27;
+    border: 1px solid #CFD8D2;
+    border-radius: 8px;
+    padding: 6px 10px;
+    min-height: 22px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QDateEdit:focus, QTextEdit:focus {
+    border: 1.5px solid #23533F;
+}
+
+QLineEdit[hatali="true"] {
+    border: 1.5px solid #DC2626;
+    background-color: #FEF2F2;
+}
+
+QLineEdit:read-only, QSpinBox:read-only {
+    background-color: #F2F5F3;
+    color: #52635A;
+}
+
+QPushButton {
+    background-color: #FFFFFF;
+    color: #22322B;
+    border: 1px solid #CFD8D2;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #EFF3F0;
+    border-color: #B4C2B9;
+}
+
+QPushButton:disabled {
+    background-color: #F2F5F3;
+    color: #95A39B;
+    border-color: #E2E7E3;
+}
+
+QPushButton[birincil="true"] {
+    background-color: #23533F;
+    color: #FFFFFF;
+    border: 1px solid #23533F;
+}
+
+QPushButton[birincil="true"]:hover {
+    background-color: #1B4232;
+    border-color: #1B4232;
+}
+
+QPushButton[vurgu="true"] {
+    background-color: #23533F;
+    color: #FFFFFF;
+    border: 1px solid #23533F;
+}
+
+QPushButton[vurgu="true"]:hover {
+    background-color: #1B4232;
+    border-color: #1B4232;
+}
+
+QPushButton[basari="true"] {
+    background-color: #2B6A4F;
+    color: #FFFFFF;
+    border: 1px solid #2B6A4F;
+}
+
+QPushButton[basari="true"]:hover {
+    background-color: #1F533D;
+}
+
+QPushButton[tehlike="true"] {
+    background-color: #FFFFFF;
+    color: #C43E3E;
+    border: 1px solid #EAB5B5;
+}
+
+QPushButton[tehlike="true"]:hover {
+    background-color: #C43E3E;
+    color: #FFFFFF;
+    border-color: #C43E3E;
+}
+
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E7E3;
+    border-radius: 8px;
+    gridline-color: #EEF2EF;
+    selection-background-color: #E1ECE5;
+    selection-color: #182921;
+    alternate-background-color: #FAFBF9;
+}
+
+QHeaderView::section {
+    background-color: #F3F6F4;
+    color: #3B4E44;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 10px;
+    border: none;
+    border-bottom: 1px solid #DCE3DE;
+    border-right: 1px solid #E9EFEA;
+}
+
+QListWidget {
+    background-color: transparent;
+    border: none;
+    padding: 2px;
+}
+
+QListWidget::item {
+    padding: 8px 4px;
+    border-bottom: 1px solid #EEF2EF;
+}
+
+QTabWidget::pane {
+    border: 1px solid #E2E7E3;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    padding: 8px;
+}
+
+QTabBar::tab {
+    background-color: #E7ECE8;
+    color: #3B4E44;
+    padding: 8px 16px;
+    margin-right: 4px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    font-weight: 600;
+}
+
+QTabBar::tab:selected {
+    background-color: #23533F;
+    color: #FFFFFF;
+}
+
+QCheckBox {
+    spacing: 6px;
+    background-color: transparent;
+}
+
+QCheckBox::indicator {
+    width: 15px;
+    height: 15px;
+    border: 1.5px solid #9AA9A0;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #23533F;
+    border-color: #23533F;
+}
+
+QDateEdit {
+    min-width: 126px;
+    padding-right: 26px;
+}
+
+QCalendarWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #CFD8D2;
+    border-radius: 10px;
+}
+
+QCalendarWidget QWidget#qt_calendar_navigationbar {
+    background-color: #EBF0EC;
+    border-bottom: 1px solid #DCE3DE;
+    min-height: 38px;
+    padding: 2px 6px;
+}
+
+QCalendarWidget QToolButton {
+    background-color: transparent;
+    color: #182921;
+    font-weight: 700;
+    font-size: 13px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 4px 10px;
+    margin: 2px 3px;
+}
+
+QCalendarWidget QToolButton#qt_calendar_monthbutton,
+QCalendarWidget QToolButton#qt_calendar_yearbutton {
+    padding: 4px 24px 4px 12px;
+}
+
+QCalendarWidget QToolButton::menu-indicator {
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+    right: 6px;
+}
+
+QCalendarWidget QToolButton:hover {
+    background-color: #D7E3DB;
+    border-color: #C2D3C8;
+}
+
+QCalendarWidget QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F7F5;
+    selection-background-color: #23533F;
+    selection-color: #FFFFFF;
+    border: none;
+    outline: 0;
+}
+
+QCalendarWidget QAbstractItemView:enabled {
+    color: #1F2D27;
+    font-size: 12px;
+}
+
+QCalendarWidget QAbstractItemView:disabled {
+    color: #A2B0A8;
+}
+
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}

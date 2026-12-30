@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RezervasyonDialogu</class>
+ <widget class="QDialog" name="RezervasyonDialogu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>680</width>
+    <height>690</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Yeni Rezervasyon</string>
+  </property>
+  <layout class="QVBoxLayout" name="ana_duzen">
+   <property name="spacing">
+    <number>10</number>
+   </property>
+   <property name="leftMargin">
+    <number>18</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>18</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="lbl_dialog_baslik">
+     <property name="text">
+      <string>Yeni Rezervasyon</string>
+     </property>
+     <property name="sayfaBaslik" stdset="0">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="musteri_satiri">
+     <item>
+      <widget class="QLabel" name="lbl_musteri">
+       <property name="text">
+        <string>Misafir *</string>
+       </property>
+      </widget>
+     </item>
+     <item stretch="1">
+      <widget class="QComboBox" name="musteri_combo"/>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_yeni_musteri">
+       <property name="text">
+        <string>+ Yeni Müşteri</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="tarih_satiri">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <layout class="QVBoxLayout" name="v_giris">
+       <item>
+        <widget class="QLabel" name="lbl_giris">
+         <property name="text">
+          <string>Giriş tarihi *</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QDateEdit" name="giris_tarih">
+         <property name="calendarPopup">
+          <bool>true</bool>
+         </property>
+         <property name="displayFormat">
+          <string>dd.MM.yyyy</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="v_cikis">
+       <item>
+        <widget class="QLabel" name="lbl_cikis">
+         <property name="text">
+          <string>Çıkış tarihi *</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QDateEdit" name="cikis_tarih">
+         <property name="calendarPopup">
+          <bool>true</bool>
+         </property>
+         <property name="displayFormat">
+          <string>dd.MM.yyyy</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="v_gece">
+       <item>
+        <widget class="QLabel" name="lbl_gece">
+         <property name="text">
+          <string>Gece</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="gece_input">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>90</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="oda_kisi_satiri">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <layout class="QVBoxLayout" name="v_yetiskin">
+       <item>
+        <widget class="QLabel" name="lbl_yetiskin">
+         <property name="text">
+          <string>Yetişkin *</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSpinBox" name="yetiskin_spin">
+         <property name="minimum">
+          <number>1</number>
+         </property>
+         <property name="maximum">
+          <number>10</number>
+         </property>
+         <property name="value">
+          <number>2</number>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="v_cocuk">
+       <item>
+        <widget class="QLabel" name="lbl_cocuk">
+         <property name="text">
+          <string>Çocuk</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSpinBox" name="cocuk_spin">
+         <property name="minimum">
+          <number>0</number>
+         </property>
+         <property name="maximum">
+          <number>10</number>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item stretch="1">
+      <layout class="QVBoxLayout" name="v_oda_tipi">
+       <item>
+        <widget class="QLabel" name="lbl_oda_tipi">
+         <property name="text">
+          <string>Oda tipi *</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="oda_tipi_combo"/>
+       </item>
+      </layout>
+     </item>
+     <item stretch="1">
+      <layout class="QVBoxLayout" name="v_oda_no">
+       <item>
+        <widget class="QLabel" name="lbl_oda_no">
+         <property name="text">
+          <string>Oda no *</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="oda_combo"/>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="hizmetler_frame">
+     <property name="kart" stdset="0">
+      <bool>true</bool>
+     </property>
+     <layout class="QVBoxLayout" name="hizmetler_duzen">
+      <item>
+       <widget class="QLabel" name="lbl_hizmetler">
+        <property name="text">
+         <string>Ek Hizmetler</string>
+        </property>
+        <property name="bolumBaslik" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="hizmet_secim_satiri"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="indirim_pesinat_satiri">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <layout class="QVBoxLayout" name="v_indirim">
+       <item>
+        <widget class="QLabel" name="lbl_indirim">
+         <property name="text">
+          <string>İndirim (%)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QDoubleSpinBox" name="indirim_spin">
+         <property name="maximum">
+          <double>100.000000000000000</double>
+         </property>
+         <property name="singleStep">
+          <double>1.000000000000000</double>
+         </property>
+         <property name="suffix">
+          <string> %</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="v_pesinat">
+       <item>
+        <widget class="QLabel" name="lbl_pesinat">
+         <property name="text">
+          <string>Peşinat (₺)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QDoubleSpinBox" name="pesinat_spin">
+         <property name="maximum">
+          <double>1000000.000000000000000</double>
+         </property>
+         <property name="singleStep">
+          <double>250.000000000000000</double>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="v_odeme_turu">
+       <item>
+        <widget class="QLabel" name="lbl_odeme_turu">
+         <property name="text">
+          <string>Peşinat türü</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="pesinat_turu_combo"/>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="v_baslangic_durum">
+       <item>
+        <widget class="QLabel" name="lbl_durum">
+         <property name="text">
+          <string>Başlangıç durumu</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="durum_combo"/>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QVBoxLayout" name="v_not">
+     <item>
+      <widget class="QLabel" name="lbl_not">
+       <property name="text">
+        <string>Rezervasyon notu</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="not_input">
+       <property name="placeholderText">
+        <string>Geç giriş yapacak, yüksek kat tercihi vb.</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="fiyat_ozet_kart">
+     <property name="kart" stdset="0">
+      <bool>true</bool>
+     </property>
+     <layout class="QVBoxLayout" name="fiyat_duzen">
+      <item>
+       <widget class="QLabel" name="lbl_fiyat_dokumu">
+        <property name="text">
+         <string>Fiyat dökümü hesaplanıyor...</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="toplam_satiri">
+        <item>
+         <widget class="QLabel" name="lbl_toplam_baslik">
+          <property name="text">
+           <string>Toplam Tutar</string>
+          </property>
+          <property name="bolumBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="toplam_bosluk">
+          <property name="orientation">
+           <enum>Qt::Orientation::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_toplam_tutar">
+          <property name="text">
+           <string>₺0,00</string>
+          </property>
+          <property name="styleSheet">
+           <string>font-size: 18px; font-weight: 700; color: #1F4D3A;</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_pesinat_kalan">
+        <property name="text">
+         <string>Peşinat: ₺0,00 · Kalan: ₺0,00</string>
+        </property>
+        <property name="kartAlt" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="uyari_etiketi">
+     <property name="text">
+      <string/>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+     <property name="hataKutusu" stdset="0">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="alt_butonlar">
+     <item>
+      <spacer name="buton_sol_bosluk">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_iptal">
+       <property name="text">
+        <string>İptal</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_kaydet">
+       <property name="text">
+        <string>Kaydet</string>
+       </property>
+       <property name="birincil" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

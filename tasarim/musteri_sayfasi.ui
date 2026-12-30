@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MusteriSayfasi</class>
+ <widget class="QWidget" name="MusteriSayfasi">
+  <layout class="QVBoxLayout" name="ana_duzen">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>20</number>
+   </property>
+   <property name="topMargin">
+    <number>18</number>
+   </property>
+   <property name="rightMargin">
+    <number>20</number>
+   </property>
+   <property name="bottomMargin">
+    <number>18</number>
+   </property>
+   <item>
+    <layout class="QHBoxLayout" name="baslik_satiri">
+     <item>
+      <widget class="QLabel" name="lbl_baslik">
+       <property name="text">
+        <string>Müşteri Yönetimi</string>
+       </property>
+       <property name="sayfaBaslik" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_alt">
+       <property name="text">
+        <string>Misafir kayıtları ve konaklama geçmişi</string>
+       </property>
+       <property name="sayfaAltBaslik" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="baslik_bosluk">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="filtre_kart">
+     <property name="kart" stdset="0">
+      <bool>true</bool>
+     </property>
+     <layout class="QHBoxLayout" name="filtre_duzen">
+      <item stretch="1">
+       <widget class="QLineEdit" name="arama_input">
+        <property name="placeholderText">
+         <string>Ad soyad, telefon veya kimlik/pasaport no ara...</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_uyruk_f">
+        <property name="text">
+         <string>Uyruk:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="uyruk_filtre"/>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_ara">
+        <property name="text">
+         <string>Ara</string>
+        </property>
+        <property name="birincil" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_temizle">
+        <property name="text">
+         <string>Temizle</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item stretch="1">
+    <layout class="QHBoxLayout" name="icerik_satiri">
+     <property name="spacing">
+      <number>14</number>
+     </property>
+     <item stretch="62">
+      <layout class="QVBoxLayout" name="sol_bolum">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item stretch="6">
+        <widget class="QTableWidget" name="musteri_tablo">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="selectionBehavior">
+          <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+         </property>
+         <property name="selectionMode">
+          <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+         </property>
+        </widget>
+       </item>
+       <item stretch="4">
+        <widget class="QFrame" name="gecmis_kart">
+         <property name="kart" stdset="0">
+          <bool>true</bool>
+         </property>
+         <layout class="QVBoxLayout" name="gecmis_duzen">
+          <item>
+           <widget class="QLabel" name="lbl_gecmis_baslik">
+            <property name="text">
+             <string>Konaklama Geçmişi</string>
+            </property>
+            <property name="bolumBaslik" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QTableWidget" name="gecmis_tablo">
+            <property name="alternatingRowColors">
+             <bool>true</bool>
+            </property>
+            <property name="selectionBehavior">
+             <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+            </property>
+            <property name="editTriggers">
+             <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item stretch="38">
+      <widget class="QFrame" name="musteri_form_kart">
+       <property name="kart" stdset="0">
+        <bool>true</bool>
+       </property>
+       <layout class="QVBoxLayout" name="form_duzen">
+        <property name="spacing">
+         <number>8</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_form_baslik">
+          <property name="text">
+           <string>Müşteri Bilgileri</string>
+          </property>
+          <property name="bolumBaslik" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="ad_soyad_satir">
+          <item>
+           <layout class="QVBoxLayout" name="v_ad">
+            <item>
+             <widget class="QLabel" name="lbl_ad">
+              <property name="text">
+               <string>Ad *</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="ad_input"/>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="v_soyad">
+            <item>
+             <widget class="QLabel" name="lbl_soyad">
+              <property name="text">
+               <string>Soyad *</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="soyad_input"/>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_tc">
+          <property name="text">
+           <string>TC Kimlik / Pasaport No *</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="tc_input"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_tel">
+          <property name="text">
+           <string>Telefon * (11 hane)</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="telefon_input">
+          <property name="placeholderText">
+           <string>05321112233</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_eposta">
+          <property name="text">
+           <string>E-posta</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="eposta_input">
+          <property name="placeholderText">
+           <string>ornek@eposta.com</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="uyruk_dogum_satir">
+          <item>
+           <layout class="QVBoxLayout" name="v_uyruk">
+            <item>
+             <widget class="QLabel" name="lbl_uyruk">
+              <property name="text">
+               <string>Uyruk</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QComboBox" name="uyruk_combo">
+              <property name="editable">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="v_dogum">
+            <item>
+             <widget class="QLabel" name="lbl_dogum">
+              <property name="text">
+               <string>Doğum tarihi</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QDateEdit" name="dogum_tarih">
+              <property name="calendarPopup">
+               <bool>true</bool>
+              </property>
+              <property name="displayFormat">
+               <string>dd.MM.yyyy</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="kayit_aktif_satir">
+          <item>
+           <layout class="QVBoxLayout" name="v_kayit">
+            <item>
+             <widget class="QLabel" name="lbl_kayit">
+              <property name="text">
+               <string>Kayıt tarihi</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="kayit_tarihi_input">
+              <property name="readOnly">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="chk_aktif">
+            <property name="text">
+             <string>Aktif müşteri</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="musteri_hata_etiket">
+          <property name="text">
+           <string/>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="hataKutusu" stdset="0">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="form_butonlari">
+          <item>
+           <widget class="QPushButton" name="btn_ekle">
+            <property name="text">
+             <string>Ekle</string>
+            </property>
+            <property name="birincil" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_guncelle">
+            <property name="text">
+             <string>Güncelle</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_sil">
+            <property name="text">
+             <string>Sil</string>
+            </property>
+            <property name="tehlike" stdset="0">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_form_temizle">
+            <property name="text">
+             <string>Temizle</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="form_alt_bosluk">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

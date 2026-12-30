@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>KayitDialogu</class>
+ <widget class="QDialog" name="KayitDialogu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>460</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>440</width>
+    <height>500</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Hesap Oluştur</string>
+  </property>
+  <layout class="QVBoxLayout" name="ana_duzen">
+   <property name="spacing">
+    <number>10</number>
+   </property>
+   <property name="leftMargin">
+    <number>26</number>
+   </property>
+   <property name="topMargin">
+    <number>22</number>
+   </property>
+   <property name="rightMargin">
+    <number>26</number>
+   </property>
+   <property name="bottomMargin">
+    <number>22</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="lbl_baslik">
+     <property name="text">
+      <string>Hesap Oluştur</string>
+     </property>
+     <property name="sayfaBaslik" stdset="0">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_alt_baslik">
+     <property name="text">
+      <string>Sisteme giriş yapabilmek için yeni hesap bilgilerinizi girin.</string>
+     </property>
+     <property name="sayfaAltBaslik" stdset="0">
+      <bool>true</bool>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_ad_soyad">
+     <property name="text">
+      <string>Ad Soyad *</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="ad_soyad_input">
+     <property name="placeholderText">
+      <string>Adınız ve soyadınız</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_eposta">
+     <property name="text">
+      <string>E-posta *</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="eposta_input">
+     <property name="placeholderText">
+      <string>ornek@otel.com</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_telefon">
+     <property name="text">
+      <string>Telefon Numarası * (11 hane)</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="telefon_input">
+     <property name="placeholderText">
+      <string>05321112233</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_rol">
+     <property name="text">
+      <string>Kullanıcı Rolü *</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="rol_combo"/>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_sifre">
+     <property name="text">
+      <string>Şifre * (en az 6 karakter)</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="sifre_input">
+     <property name="echoMode">
+      <enum>QLineEdit::EchoMode::Password</enum>
+     </property>
+     <property name="placeholderText">
+      <string>Şifrenizi belirleyin</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_sifre_tekrar">
+     <property name="text">
+      <string>Şifre Tekrar *</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="sifre_tekrar_input">
+     <property name="echoMode">
+      <enum>QLineEdit::EchoMode::Password</enum>
+     </property>
+     <property name="placeholderText">
+      <string>Şifrenizi tekrar girin</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="hata_etiketi">
+     <property name="text">
+      <string/>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+     <property name="hataKutusu" stdset="0">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buton_satiri">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="btn_iptal">
+       <property name="minimumSize">
+        <size>
+         <width>95</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>İptal</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_kayit_ol">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>36</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Hesap Oluştur</string>
+       </property>
+       <property name="default">
+        <bool>true</bool>
+       </property>
+       <property name="birincil" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

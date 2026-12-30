@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AnaPencere</class>
+ <widget class="QMainWindow" name="AnaPencere">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1360</width>
+    <height>840</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1140</width>
+    <height>720</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Otel Rezervasyon Yönetim Sistemi</string>
+  </property>
+  <widget class="QWidget" name="merkez_widget">
+   <layout class="QHBoxLayout" name="ana_duzen">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="sol_menu_frame">
+      <property name="minimumSize">
+       <size>
+        <width>225</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>225</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <layout class="QVBoxLayout" name="sol_menu_duzen">
+       <property name="spacing">
+        <number>5</number>
+       </property>
+       <property name="leftMargin">
+        <number>14</number>
+       </property>
+       <property name="topMargin">
+        <number>12</number>
+       </property>
+       <property name="rightMargin">
+        <number>14</number>
+       </property>
+       <property name="bottomMargin">
+        <number>16</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="marka_logo_ikon">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>98</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>102</height>
+          </size>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="sol_ayrac">
+         <property name="frameShape">
+          <enum>QFrame::Shape::HLine</enum>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="marka_bosluk">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <property name="sizeType">
+          <enum>QSizePolicy::Policy::Fixed</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>6</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_ana_panel">
+         <property name="text">
+          <string> Ana Panel</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_rezervasyonlar">
+         <property name="text">
+          <string> Rezervasyonlar</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_takvim">
+         <property name="text">
+          <string> Doluluk Takvimi</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_odalar">
+         <property name="text">
+          <string> Odalar</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_musteriler">
+         <property name="text">
+          <string> Müşteriler</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_calisanlar">
+         <property name="text">
+          <string> Çalışanlar</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_raporlar">
+         <property name="text">
+          <string> Raporlar</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_ayarlar">
+         <property name="text">
+          <string> Ayarlar</string>
+         </property>
+         <property name="navButon" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="menu_alt_bosluk">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="profil_satiri">
+         <property name="spacing">
+          <number>10</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="kullanici_avatar_ikon">
+           <property name="minimumSize">
+            <size>
+             <width>36</width>
+             <height>36</height>
+            </size>
+           </property>
+           <property name="maximumSize">
+            <size>
+             <width>36</width>
+             <height>36</height>
+            </size>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="profil_yazi">
+           <property name="spacing">
+            <number>1</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="kullanici_ad_etiket">
+             <property name="text">
+              <string>Kullanıcı</string>
+             </property>
+             <property name="styleSheet">
+              <string>font-weight: 700; color: #192B23; font-size: 13px;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="kullanici_rol_etiket">
+             <property name="text">
+              <string>Otel Yöneticisi</string>
+             </property>
+             <property name="styleSheet">
+              <string>color: #5B6E64; font-size: 11px;</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_cikis_yap">
+         <property name="text">
+          <string> Çıkış Yap</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QStackedWidget" name="sayfa_yigini"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1360</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu_dosya">
+    <property name="title">
+     <string>Dosya</string>
+    </property>
+    <addaction name="aksiyon_sifre_degistir"/>
+    <addaction name="aksiyon_cikis_yap"/>
+    <addaction name="separator"/>
+    <addaction name="aksiyon_uygulamadan_cik"/>
+   </widget>
+   <widget class="QMenu" name="menu_duzenle">
+    <property name="title">
+     <string>Düzenle</string>
+    </property>
+    <addaction name="aksiyon_oda_tipleri"/>
+    <addaction name="aksiyon_sezon_ayarlari"/>
+    <addaction name="aksiyon_ek_hizmetler"/>
+    <addaction name="aksiyon_personel_yonetimi"/>
+   </widget>
+   <widget class="QMenu" name="menu_rezervasyon">
+    <property name="title">
+     <string>Rezervasyon</string>
+    </property>
+    <addaction name="aksiyon_yeni_rezervasyon"/>
+    <addaction name="aksiyon_rezervasyon_listesi"/>
+    <addaction name="aksiyon_doluluk_takvimi"/>
+   </widget>
+   <widget class="QMenu" name="menu_raporlar">
+    <property name="title">
+     <string>Raporlar</string>
+    </property>
+    <addaction name="aksiyon_raporlar_ekrani"/>
+    <addaction name="aksiyon_rapor_pdf"/>
+    <addaction name="aksiyon_rapor_csv"/>
+   </widget>
+   <widget class="QMenu" name="menu_yardim">
+    <property name="title">
+     <string>Yardım</string>
+    </property>
+    <addaction name="aksiyon_hakkinda"/>
+   </widget>
+   <addaction name="menu_dosya"/>
+   <addaction name="menu_duzenle"/>
+   <addaction name="menu_rezervasyon"/>
+   <addaction name="menu_raporlar"/>
+   <addaction name="menu_yardim"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="aksiyon_sifre_degistir">
+   <property name="text">
+    <string>Şifre Değiştir</string>
+   </property>
+  </action>
+  <action name="aksiyon_cikis_yap">
+   <property name="text">
+    <string>Oturumu Kapat</string>
+   </property>
+  </action>
+  <action name="aksiyon_uygulamadan_cik">
+   <property name="text">
+    <string>Uygulamadan Çık</string>
+   </property>
+  </action>
+  <action name="aksiyon_oda_tipleri">
+   <property name="text">
+    <string>Oda Tipleri</string>
+   </property>
+  </action>
+  <action name="aksiyon_sezon_ayarlari">
+   <property name="text">
+    <string>Sezon Ayarları</string>
+   </property>
+  </action>
+  <action name="aksiyon_ek_hizmetler">
+   <property name="text">
+    <string>Ek Hizmetler</string>
+   </property>
+  </action>
+  <action name="aksiyon_personel_yonetimi">
+   <property name="text">
+    <string>Personel Yönetimi</string>
+   </property>
+  </action>
+  <action name="aksiyon_yeni_rezervasyon">
+   <property name="text">
+    <string>Yeni Rezervasyon</string>
+   </property>
+  </action>
+  <action name="aksiyon_rezervasyon_listesi">
+   <property name="text">
+    <string>Rezervasyonlar</string>
+   </property>
+  </action>
+  <action name="aksiyon_doluluk_takvimi">
+   <property name="text">
+    <string>Doluluk Takvimi</string>
+   </property>
+  </action>
+  <action name="aksiyon_raporlar_ekrani">
+   <property name="text">
+    <string>Raporlar ve İstatistikler</string>
+   </property>
+  </action>
+  <action name="aksiyon_rapor_pdf">
+   <property name="text">
+    <string>PDF Dışa Aktar</string>
+   </property>
+  </action>
+  <action name="aksiyon_rapor_csv">
+   <property name="text">
+    <string>CSV Dışa Aktar</string>
+   </property>
+  </action>
+  <action name="aksiyon_hakkinda">
+   <property name="text">
+    <string>Hakkında</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
